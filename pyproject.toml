@@ -1,0 +1,22 @@
+[project]
+name = "qdrant-capstone"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "surya-railsfactory",email = "surya.d@sedintechnologies.com"}
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "qdrant-client (>=1.20.0,<2.0.0)",
+    "sentence-transformers (>=6.3.0,<7.0.0)",
+    "scikit-learn (>=1.9.1,<2.0.0)",
+    "numpy (>=2.5.5,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
