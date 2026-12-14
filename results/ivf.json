@@ -1,0 +1,407 @@
+[
+  {
+    "query_id": 0,
+    "query": "a question about a graphics card driver",
+    "methods": {
+      "exact": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 3.803,
+        "overlap": 1.0
+      },
+      "ivf_nprobe1": {
+        "ids": [
+          5379,
+          2238,
+          4863,
+          3399,
+          209
+        ],
+        "scores": [
+          0.48238852620124817,
+          0.4387222230434418,
+          0.4094969928264618,
+          0.40443184971809387,
+          0.4012490212917328
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.sys.ibm.pc.hardware",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 0.041,
+        "overlap": 0.4
+      },
+      "ivf_nprobe8": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238852620124817,
+          0.4387222230434418,
+          0.4374142289161682,
+          0.43108582496643066,
+          0.4158368706703186
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 0.177,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 1,
+    "query": "people arguing about whether God exists",
+    "methods": {
+      "exact": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 4.366,
+        "overlap": 1.0
+      },
+      "ivf_nprobe1": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.6280018091201782,
+          0.6033395528793335,
+          0.5764697194099426,
+          0.5649375915527344,
+          0.5408898591995239
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 0.041,
+        "overlap": 1.0
+      },
+      "ivf_nprobe8": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.6280018091201782,
+          0.6033395528793335,
+          0.5764697194099426,
+          0.5649375915527344,
+          0.5408898591995239
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 0.162,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 2,
+    "query": "advice on buying a used motorcycle",
+    "methods": {
+      "exact": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 3.761,
+        "overlap": 1.0
+      },
+      "ivf_nprobe1": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668395996094,
+          0.6237537860870361,
+          0.6237537860870361,
+          0.5965486764907837,
+          0.5823845863342285
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 0.04,
+        "overlap": 1.0
+      },
+      "ivf_nprobe8": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668395996094,
+          0.6237537860870361,
+          0.6237537860870361,
+          0.5965486764907837,
+          0.5823845863342285
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 0.138,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 3,
+    "query": "discussion of a hockey playoff game",
+    "methods": {
+      "exact": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 3.861,
+        "overlap": 1.0
+      },
+      "ivf_nprobe1": {
+        "ids": [
+          3834,
+          4421,
+          937,
+          2299,
+          2720
+        ],
+        "scores": [
+          0.6311625838279724,
+          0.5869171619415283,
+          0.5856263041496277,
+          0.5650089383125305,
+          0.5541824102401733
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 0.04,
+        "overlap": 0.8
+      },
+      "ivf_nprobe8": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604579925537,
+          0.6311625838279724,
+          0.5869171619415283,
+          0.5856263041496277,
+          0.5650089383125305
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 0.132,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 4,
+    "query": "government rules about encryption and gun ownership",
+    "methods": {
+      "exact": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 4.138,
+        "overlap": 1.0
+      },
+      "ivf_nprobe1": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.591839075088501,
+          0.5882359147071838,
+          0.577523946762085,
+          0.5751094818115234,
+          0.5700287222862244
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 0.043,
+        "overlap": 1.0
+      },
+      "ivf_nprobe8": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.591839075088501,
+          0.5882359147071838,
+          0.577523946762085,
+          0.5751094818115234,
+          0.5700287222862244
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 0.153,
+        "overlap": 1.0
+      }
+    }
+  }
+]

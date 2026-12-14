@@ -25,7 +25,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.728,
+        "latency_ms": 3.763,
         "overlap": 1.0
       },
       "hnsw_default_efdefault": {
@@ -50,7 +50,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.533,
+        "latency_ms": 3.336,
         "overlap": 1.0
       },
       "hnsw_weak_efdefault": {
@@ -75,7 +75,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.875,
+        "latency_ms": 3.003,
         "overlap": 1.0
       },
       "hnsw_default_ef16": {
@@ -100,7 +100,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 6.311,
+        "latency_ms": 3.089,
         "overlap": 1.0
       },
       "hnsw_weak_ef16": {
@@ -125,7 +125,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 7.867,
+        "latency_ms": 3.134,
         "overlap": 1.0
       },
       "hnsw_default_ef64": {
@@ -150,7 +150,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.915,
+        "latency_ms": 3.561,
         "overlap": 1.0
       },
       "hnsw_weak_ef64": {
@@ -175,7 +175,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.053,
+        "latency_ms": 3.105,
         "overlap": 1.0
       },
       "hnsw_default_ef128": {
@@ -200,7 +200,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.491,
+        "latency_ms": 3.505,
         "overlap": 1.0
       },
       "hnsw_weak_ef128": {
@@ -225,7 +225,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.2,
+        "latency_ms": 3.12,
         "overlap": 1.0
       }
     }
@@ -256,7 +256,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 4.673,
+        "latency_ms": 4.274,
         "overlap": 1.0
       },
       "hnsw_default_efdefault": {
@@ -281,33 +281,33 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 5.326,
+        "latency_ms": 3.777,
         "overlap": 1.0
       },
       "hnsw_weak_efdefault": {
         "ids": [
           760,
-          3592,
-          531,
-          4369,
-          2694
+          2694,
+          2442,
+          5949,
+          5067
         ],
         "scores": [
           0.62800175,
-          0.60333955,
-          0.57646966,
-          0.5649376,
-          0.5408898
+          0.5408898,
+          0.53959864,
+          0.5254906,
+          0.5059014
         ],
         "categories": [
           "alt.atheism",
           "alt.atheism",
-          "alt.atheism",
+          "soc.religion.christian",
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 6.194,
-        "overlap": 1.0
+        "latency_ms": 3.109,
+        "overlap": 0.4
       },
       "hnsw_default_ef16": {
         "ids": [
@@ -331,33 +331,33 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 6.254,
+        "latency_ms": 3.575,
         "overlap": 1.0
       },
       "hnsw_weak_ef16": {
         "ids": [
           760,
-          3592,
-          531,
-          4369,
-          2694
+          2694,
+          2442,
+          5949,
+          5067
         ],
         "scores": [
           0.62800175,
-          0.60333955,
-          0.57646966,
-          0.5649376,
-          0.5408898
+          0.5408898,
+          0.53959864,
+          0.5254906,
+          0.5059014
         ],
         "categories": [
           "alt.atheism",
           "alt.atheism",
-          "alt.atheism",
+          "soc.religion.christian",
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 6.493,
-        "overlap": 1.0
+        "latency_ms": 3.072,
+        "overlap": 0.4
       },
       "hnsw_default_ef64": {
         "ids": [
@@ -381,7 +381,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 6.932,
+        "latency_ms": 3.639,
         "overlap": 1.0
       },
       "hnsw_weak_ef64": {
@@ -406,7 +406,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 6.87,
+        "latency_ms": 3.38,
         "overlap": 1.0
       },
       "hnsw_default_ef128": {
@@ -431,7 +431,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 8.159,
+        "latency_ms": 3.727,
         "overlap": 1.0
       },
       "hnsw_weak_ef128": {
@@ -456,7 +456,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 7.205,
+        "latency_ms": 3.393,
         "overlap": 1.0
       }
     }
@@ -487,7 +487,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 5.581,
+        "latency_ms": 3.815,
         "overlap": 1.0
       },
       "hnsw_default_efdefault": {
@@ -512,23 +512,23 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 5.692,
+        "latency_ms": 3.128,
         "overlap": 1.0
       },
       "hnsw_weak_efdefault": {
         "ids": [
           1510,
           348,
-          2512,
           5736,
-          3576
+          3576,
+          2724
         ],
         "scores": [
           0.7311668,
           0.6237538,
-          0.6237538,
           0.5965487,
-          0.5823846
+          0.5823846,
+          0.534343
         ],
         "categories": [
           "rec.motorcycles",
@@ -537,8 +537,8 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 5.709,
-        "overlap": 1.0
+        "latency_ms": 3.001,
+        "overlap": 0.8
       },
       "hnsw_default_ef16": {
         "ids": [
@@ -562,23 +562,23 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 7.031,
+        "latency_ms": 3.141,
         "overlap": 1.0
       },
       "hnsw_weak_ef16": {
         "ids": [
           1510,
           348,
-          2512,
           5736,
-          3576
+          3576,
+          2724
         ],
         "scores": [
           0.7311668,
           0.6237538,
-          0.6237538,
           0.5965487,
-          0.5823846
+          0.5823846,
+          0.534343
         ],
         "categories": [
           "rec.motorcycles",
@@ -587,8 +587,8 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 5.708,
-        "overlap": 1.0
+        "latency_ms": 2.935,
+        "overlap": 0.8
       },
       "hnsw_default_ef64": {
         "ids": [
@@ -612,7 +612,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.505,
+        "latency_ms": 3.071,
         "overlap": 1.0
       },
       "hnsw_weak_ef64": {
@@ -637,7 +637,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.497,
+        "latency_ms": 2.723,
         "overlap": 1.0
       },
       "hnsw_default_ef128": {
@@ -662,7 +662,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.573,
+        "latency_ms": 3.359,
         "overlap": 1.0
       },
       "hnsw_weak_ef128": {
@@ -687,7 +687,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 7.648,
+        "latency_ms": 2.845,
         "overlap": 1.0
       }
     }
@@ -718,7 +718,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 8.503,
+        "latency_ms": 3.777,
         "overlap": 1.0
       },
       "hnsw_default_efdefault": {
@@ -743,23 +743,23 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 6.607,
+        "latency_ms": 3.259,
         "overlap": 1.0
       },
       "hnsw_weak_efdefault": {
         "ids": [
           5395,
-          3834,
-          4421,
           937,
-          2299
+          2299,
+          2720,
+          2563
         ],
         "scores": [
           0.6402604,
-          0.6311626,
-          0.58691716,
           0.5856263,
-          0.56500894
+          0.56500894,
+          0.55418235,
+          0.5496396
         ],
         "categories": [
           "rec.sport.hockey",
@@ -768,8 +768,8 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 6.583,
-        "overlap": 1.0
+        "latency_ms": 2.74,
+        "overlap": 0.6
       },
       "hnsw_default_ef16": {
         "ids": [
@@ -793,23 +793,23 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 5.019,
+        "latency_ms": 3.203,
         "overlap": 1.0
       },
       "hnsw_weak_ef16": {
         "ids": [
           5395,
-          3834,
-          4421,
           937,
-          2299
+          2299,
+          2720,
+          2563
         ],
         "scores": [
           0.6402604,
-          0.6311626,
-          0.58691716,
           0.5856263,
-          0.56500894
+          0.56500894,
+          0.55418235,
+          0.5496396
         ],
         "categories": [
           "rec.sport.hockey",
@@ -818,8 +818,8 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 5.344,
-        "overlap": 1.0
+        "latency_ms": 2.961,
+        "overlap": 0.6
       },
       "hnsw_default_ef64": {
         "ids": [
@@ -843,7 +843,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 6.788,
+        "latency_ms": 4.377,
         "overlap": 1.0
       },
       "hnsw_weak_ef64": {
@@ -868,7 +868,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 5.811,
+        "latency_ms": 3.17,
         "overlap": 1.0
       },
       "hnsw_default_ef128": {
@@ -893,7 +893,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 6.703,
+        "latency_ms": 3.545,
         "overlap": 1.0
       },
       "hnsw_weak_ef128": {
@@ -918,7 +918,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 5.389,
+        "latency_ms": 2.996,
         "overlap": 1.0
       }
     }
@@ -949,7 +949,7 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.443,
+        "latency_ms": 3.98,
         "overlap": 1.0
       },
       "hnsw_default_efdefault": {
@@ -974,23 +974,23 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.978,
+        "latency_ms": 3.386,
         "overlap": 1.0
       },
       "hnsw_weak_efdefault": {
         "ids": [
           4419,
-          3369,
           3535,
           2502,
-          5306
+          5306,
+          2730
         ],
         "scores": [
           0.5918391,
-          0.5882359,
           0.57752395,
           0.5751095,
-          0.5700288
+          0.5700288,
+          0.5567448
         ],
         "categories": [
           "talk.politics.guns",
@@ -999,8 +999,8 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.198,
-        "overlap": 1.0
+        "latency_ms": 2.819,
+        "overlap": 0.8
       },
       "hnsw_default_ef16": {
         "ids": [
@@ -1024,23 +1024,23 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 7.521,
+        "latency_ms": 3.025,
         "overlap": 1.0
       },
       "hnsw_weak_ef16": {
         "ids": [
           4419,
-          3369,
           3535,
           2502,
-          5306
+          5306,
+          2730
         ],
         "scores": [
           0.5918391,
-          0.5882359,
           0.57752395,
           0.5751095,
-          0.5700288
+          0.5700288,
+          0.5567448
         ],
         "categories": [
           "talk.politics.guns",
@@ -1049,8 +1049,8 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.674,
-        "overlap": 1.0
+        "latency_ms": 2.762,
+        "overlap": 0.8
       },
       "hnsw_default_ef64": {
         "ids": [
@@ -1074,23 +1074,23 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 7.427,
+        "latency_ms": 3.144,
         "overlap": 1.0
       },
       "hnsw_weak_ef64": {
         "ids": [
           4419,
-          3369,
           3535,
           2502,
-          5306
+          5306,
+          2730
         ],
         "scores": [
           0.5918391,
-          0.5882359,
           0.57752395,
           0.5751095,
-          0.5700288
+          0.5700288,
+          0.5567448
         ],
         "categories": [
           "talk.politics.guns",
@@ -1099,8 +1099,8 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.963,
-        "overlap": 1.0
+        "latency_ms": 2.93,
+        "overlap": 0.8
       },
       "hnsw_default_ef128": {
         "ids": [
@@ -1124,23 +1124,23 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 6.56,
+        "latency_ms": 3.258,
         "overlap": 1.0
       },
       "hnsw_weak_ef128": {
         "ids": [
           4419,
-          3369,
           3535,
           2502,
-          5306
+          5306,
+          2730
         ],
         "scores": [
           0.5918391,
-          0.5882359,
           0.57752395,
           0.5751095,
-          0.5700288
+          0.5700288,
+          0.5567448
         ],
         "categories": [
           "talk.politics.guns",
@@ -1149,8 +1149,8 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 5.016,
-        "overlap": 1.0
+        "latency_ms": 2.902,
+        "overlap": 0.8
       }
     }
   }

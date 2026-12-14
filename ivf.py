@@ -14,7 +14,7 @@ def _normalize(x):
     return x / np.clip(norms, 1e-12, None)     # clip avoids divide-by-zero
 
 
-def build_ivf_index(vectors, n_clusters=50, seed=42):
+def build_ivf_index(vectors, n_clusters=80, seed=42):
     unit = _normalize(vectors).astype("float32")
     km = KMeans(n_clusters=n_clusters, random_state=seed, n_init=10).fit(unit)
     # inverted lists: cluster id -> array of vector ids in that cluster
@@ -56,7 +56,7 @@ def load_ivf_index(path=INDEX_PATH):
 
 if __name__ == "__main__":
     vectors = np.load(DATA_DIR / "vectors.npy")
-    index = build_ivf_index(vectors, n_clusters=50)
+    index = build_ivf_index(vectors, n_clusters=80)
     save_index(index)
     sizes = [len(v) for v in index["lists"].values()]
     print(f"built {len(sizes)} clusters; sizes min={min(sizes)} max={max(sizes)} mean={np.mean(sizes):.0f}")

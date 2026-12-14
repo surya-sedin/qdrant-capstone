@@ -16,13 +16,15 @@ from qdrant_client.models import (
 URL = "http://localhost:6333"
 DATA_DIR = Path("data")
 
-# name -> (distance metric, hnsw config or None for Qdrant's defaults)
+# name -> (distance metric, hnsw config)
+# full_scan_threshold=10 forces Qdrant to traverse HNSW instead of falling back
+# to brute-force full scan on segments smaller than the 10,000 KB default.
 COLLECTIONS = {
-    "docs_cosine":    (Distance.COSINE, None),   # also our "default HNSW" collection
-    "docs_euclid":    (Distance.EUCLID, None),
-    "docs_dot":       (Distance.DOT,    None),
+    "docs_cosine":    (Distance.COSINE, HnswConfigDiff(full_scan_threshold=10)),   # default m=16, ef_construct=100
+    "docs_euclid":    (Distance.EUCLID, HnswConfigDiff(full_scan_threshold=10)),
+    "docs_dot":       (Distance.DOT,    HnswConfigDiff(full_scan_threshold=10)),
     # Part 3: deliberately under-tuned graph (defaults are m=16, ef_construct=100)
-    "docs_hnsw_weak": (Distance.COSINE, HnswConfigDiff(m=4, ef_construct=8)),
+    "docs_hnsw_weak": (Distance.COSINE, HnswConfigDiff(m=4, ef_construct=8, full_scan_threshold=10)),
 }
 
 
@@ -45,7 +47,7 @@ def build_collection(client, name, distance, hnsw, vectors, metadata, batch=256)
         vectors_config=VectorParams(size=vectors.shape[1], distance=distance),
         hnsw_config=hnsw,
         # build the HNSW graph even for our small dataset:
-        optimizers_config=OptimizersConfigDiff(indexing_threshold=1000),
+        optimizers_config=OptimizersConfigDiff(indexing_threshold=100),
     )
 
     for start in range(0, len(vectors), batch):
