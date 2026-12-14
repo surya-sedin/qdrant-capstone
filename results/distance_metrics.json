@@ -25,7 +25,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 5.849
+        "latency_ms": 8.006
       },
       "euclid": {
         "ids": [
@@ -49,7 +49,7 @@
           "comp.graphics",
           "comp.os.ms-windows.misc"
         ],
-        "latency_ms": 4.383
+        "latency_ms": 7.196
       },
       "dot": {
         "ids": [
@@ -73,7 +73,7 @@
           "comp.sys.ibm.pc.hardware",
           "comp.sys.ibm.pc.hardware"
         ],
-        "latency_ms": 4.069
+        "latency_ms": 5.572
       }
     }
   },
@@ -103,7 +103,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 4.572
+        "latency_ms": 7.369
       },
       "euclid": {
         "ids": [
@@ -127,7 +127,7 @@
           "alt.atheism",
           "alt.atheism"
         ],
-        "latency_ms": 4.334
+        "latency_ms": 6.12
       },
       "dot": {
         "ids": [
@@ -151,7 +151,7 @@
           "talk.religion.misc",
           "alt.atheism"
         ],
-        "latency_ms": 4.331
+        "latency_ms": 6.61
       }
     }
   },
@@ -181,7 +181,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.05
+        "latency_ms": 4.547
       },
       "euclid": {
         "ids": [
@@ -205,7 +205,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.647
+        "latency_ms": 4.338
       },
       "dot": {
         "ids": [
@@ -229,7 +229,7 @@
           "rec.motorcycles",
           "rec.motorcycles"
         ],
-        "latency_ms": 4.394
+        "latency_ms": 4.414
       }
     }
   },
@@ -259,7 +259,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 4.25
+        "latency_ms": 5.066
       },
       "euclid": {
         "ids": [
@@ -283,7 +283,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 4.208
+        "latency_ms": 5.13
       },
       "dot": {
         "ids": [
@@ -307,7 +307,7 @@
           "rec.sport.hockey",
           "rec.sport.hockey"
         ],
-        "latency_ms": 4.009
+        "latency_ms": 5.115
       }
     }
   },
@@ -337,7 +337,7 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 4.203
+        "latency_ms": 4.758
       },
       "euclid": {
         "ids": [
@@ -361,7 +361,7 @@
           "talk.politics.guns",
           "talk.politics.guns"
         ],
-        "latency_ms": 4.087
+        "latency_ms": 4.252
       },
       "dot": {
         "ids": [
@@ -385,7 +385,7 @@
           "talk.politics.guns",
           "rec.autos"
         ],
-        "latency_ms": 3.964
+        "latency_ms": 5.35
       }
     }
   }

@@ -1,0 +1,1157 @@
+[
+  {
+    "query_id": 0,
+    "query": "a question about a graphics card driver",
+    "methods": {
+      "exact": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.728,
+        "overlap": 1.0
+      },
+      "hnsw_default_efdefault": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.533,
+        "overlap": 1.0
+      },
+      "hnsw_weak_efdefault": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.875,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef16": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 6.311,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef16": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 7.867,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef64": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.915,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef64": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.053,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef128": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.491,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef128": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.2,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 1,
+    "query": "people arguing about whether God exists",
+    "methods": {
+      "exact": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 4.673,
+        "overlap": 1.0
+      },
+      "hnsw_default_efdefault": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 5.326,
+        "overlap": 1.0
+      },
+      "hnsw_weak_efdefault": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 6.194,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef16": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 6.254,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef16": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 6.493,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef64": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 6.932,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef64": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 6.87,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef128": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 8.159,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef128": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 7.205,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 2,
+    "query": "advice on buying a used motorcycle",
+    "methods": {
+      "exact": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 5.581,
+        "overlap": 1.0
+      },
+      "hnsw_default_efdefault": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 5.692,
+        "overlap": 1.0
+      },
+      "hnsw_weak_efdefault": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 5.709,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef16": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 7.031,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef16": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 5.708,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef64": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.505,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef64": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.497,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef128": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.573,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef128": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 7.648,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 3,
+    "query": "discussion of a hockey playoff game",
+    "methods": {
+      "exact": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 8.503,
+        "overlap": 1.0
+      },
+      "hnsw_default_efdefault": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 6.607,
+        "overlap": 1.0
+      },
+      "hnsw_weak_efdefault": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 6.583,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef16": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 5.019,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef16": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 5.344,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef64": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 6.788,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef64": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 5.811,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef128": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 6.703,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef128": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 5.389,
+        "overlap": 1.0
+      }
+    }
+  },
+  {
+    "query_id": 4,
+    "query": "government rules about encryption and gun ownership",
+    "methods": {
+      "exact": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.443,
+        "overlap": 1.0
+      },
+      "hnsw_default_efdefault": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.978,
+        "overlap": 1.0
+      },
+      "hnsw_weak_efdefault": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.198,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef16": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 7.521,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef16": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.674,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef64": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 7.427,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef64": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.963,
+        "overlap": 1.0
+      },
+      "hnsw_default_ef128": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 6.56,
+        "overlap": 1.0
+      },
+      "hnsw_weak_ef128": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 5.016,
+        "overlap": 1.0
+      }
+    }
+  }
+]

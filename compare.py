@@ -76,6 +76,31 @@ METRIC_METHODS = {
     "dot":    lambda q: qdrant_search("docs_dot", q),
 }
 
+
+# ---------- Part 3: HNSW vs exact ----------
+EF_VALUES = [16, 64, 128]
+
+EXACT = lambda q: qdrant_search("docs_cosine", q, exact=True)   # ground truth
+
+HNSW_METHODS = {
+    "exact": EXACT,
+    "hnsw_default_efdefault": lambda q: qdrant_search("docs_cosine", q),
+    "hnsw_weak_efdefault":    lambda q: qdrant_search("docs_hnsw_weak", q),
+}
+for ef in EF_VALUES:
+    HNSW_METHODS[f"hnsw_default_ef{ef}"] = lambda q, ef=ef: qdrant_search("docs_cosine", q, ef=ef)
+    HNSW_METHODS[f"hnsw_weak_ef{ef}"]    = lambda q, ef=ef: qdrant_search("docs_hnsw_weak", q, ef=ef)
+
+
+def add_overlap(results, reference="exact"):
+    """Add 'overlap' = |ids ∩ exact_ids| / K to every method, in place."""
+    for r in results:
+        ref_ids = set(r["methods"][reference]["ids"])
+        for m in r["methods"].values():
+            m["overlap"] = len(ref_ids & set(m["ids"])) / K
+    return results
+
+
 if __name__ == "__main__":
     metric_results = run_group(METRIC_METHODS)
     save("distance_metrics.json", metric_results)
@@ -84,3 +109,5 @@ if __name__ == "__main__":
         orders = {name: m["ids"] for name, m in r["methods"].items()}
         same = orders["cosine"] == orders["euclid"] == orders["dot"]
         print(f"Query {r['query_id']} ({r['query']!r}): {'same order' if same else 'ORDER DIFFERS'}")
+    hnsw_results = add_overlap(run_group(HNSW_METHODS))
+    save("hnsw.json", hnsw_results)
