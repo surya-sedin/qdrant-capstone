@@ -100,6 +100,16 @@ def add_overlap(results, reference="exact"):
             m["overlap"] = len(ref_ids & set(m["ids"])) / K
     return results
 
+# ---------- Part 4: custom IVF ----------
+from ivf import load_ivf_index, search_ivf
+
+ivf_index = load_ivf_index()
+NPROBE_VALUES = [1, 8]
+
+IVF_METHODS = {
+    f"ivf_nprobe{n}": (lambda q, n=n: search_ivf(ivf_index, q, nprobe=n, k=K))
+    for n in NPROBE_VALUES
+}
 
 if __name__ == "__main__":
     metric_results = run_group(METRIC_METHODS)
@@ -111,3 +121,5 @@ if __name__ == "__main__":
         print(f"Query {r['query_id']} ({r['query']!r}): {'same order' if same else 'ORDER DIFFERS'}")
     hnsw_results = add_overlap(run_group(HNSW_METHODS))
     save("hnsw.json", hnsw_results)
+    ivf_results = add_overlap(run_group({"exact": EXACT, **IVF_METHODS}))
+    save("ivf.json", ivf_results)
