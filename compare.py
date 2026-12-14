@@ -111,15 +111,53 @@ IVF_METHODS = {
     for n in NPROBE_VALUES
 }
 
-if __name__ == "__main__":
-    metric_results = run_group(METRIC_METHODS)
-    save("distance_metrics.json", metric_results)
+# ---------- Part 5: summary table ----------
+def summarize(*groups):
+    rows = {}
+    for group in groups:
+        for q in group:
+            for name, r in q["methods"].items():
+                row = rows.setdefault(name, {"overlap": [], "lat": []})
+                row["overlap"].append(r["overlap"])
+                row["lat"].append(r["latency_ms"])
+    lines = ["| Method | Avg top-5 overlap | Avg latency (ms) |", "|---|---|---|"]
+    for name, row in rows.items():
+        lines.append(f"| {name} | {np.mean(row['overlap']):.2f} | {np.mean(row['lat']):.2f} |")
+    return "\n".join(lines)
 
-    for r in metric_results:                      # find queries where order differs
-        orders = {name: m["ids"] for name, m in r["methods"].items()}
-        same = orders["cosine"] == orders["euclid"] == orders["dot"]
-        print(f"Query {r['query_id']} ({r['query']!r}): {'same order' if same else 'ORDER DIFFERS'}")
-    hnsw_results = add_overlap(run_group(HNSW_METHODS))
-    save("hnsw.json", hnsw_results)
-    ivf_results = add_overlap(run_group({"exact": EXACT, **IVF_METHODS}))
-    save("ivf.json", ivf_results)
+
+# ---------- Live demo: one query, every method, one pass ----------
+ALL_METHODS = {**METRIC_METHODS, **HNSW_METHODS, **IVF_METHODS}
+
+def demo(query_id):
+    qvec = query_vecs[query_id]
+    print(f"\nQuery {query_id}: {query_texts[query_id]!r}\n")
+    exact_ids = set(i for i, _ in EXACT(qvec))
+    for name, fn in ALL_METHODS.items():
+        r = run_method(fn, qvec)
+        overlap = len(exact_ids & set(r["ids"])) / K
+        print(f"[{name}]  {r['latency_ms']} ms  overlap-vs-exact={overlap:.1f}")
+        for pid, score, cat in zip(r["ids"], r["scores"], r["categories"]):
+            print(f"    id={pid:<5} score={score:.4f}  {cat}")
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--query", type=int, help="demo mode: run ONE query through every method")
+    args = ap.parse_args()
+
+    if args.query is not None:
+        demo(args.query)
+    else:
+        metric_results = run_group(METRIC_METHODS)
+        save("distance_metrics.json", metric_results)
+
+        hnsw_results = add_overlap(run_group(HNSW_METHODS))
+        save("hnsw.json", hnsw_results)
+
+        ivf_results = add_overlap(run_group({"exact": EXACT, **IVF_METHODS}))
+        save("ivf.json", ivf_results)
+
+        table = summarize(hnsw_results, ivf_results)
+        (RESULTS_DIR / "summary_table.md").write_text(table)
+        print(table)
