@@ -1,0 +1,392 @@
+[
+  {
+    "query_id": 0,
+    "query": "a question about a graphics card driver",
+    "methods": {
+      "cosine": {
+        "ids": [
+          5379,
+          2238,
+          5397,
+          4924,
+          654
+        ],
+        "scores": [
+          0.48238853,
+          0.4387222,
+          0.4374143,
+          0.43108588,
+          0.41583693
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.sys.ibm.pc.hardware",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 5.849
+      },
+      "euclid": {
+        "ids": [
+          5379,
+          4924,
+          5397,
+          3399,
+          654
+        ],
+        "scores": [
+          6.20313,
+          6.386944,
+          6.39479,
+          6.4306455,
+          6.4492726
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.graphics",
+          "comp.os.ms-windows.misc",
+          "comp.graphics",
+          "comp.os.ms-windows.misc"
+        ],
+        "latency_ms": 4.383
+      },
+      "dot": {
+        "ids": [
+          5379,
+          3399,
+          4774,
+          2633,
+          3380
+        ],
+        "scores": [
+          8.891474,
+          8.703358,
+          8.036293,
+          7.757623,
+          7.717983
+        ],
+        "categories": [
+          "misc.forsale",
+          "comp.graphics",
+          "comp.os.ms-windows.misc",
+          "comp.sys.ibm.pc.hardware",
+          "comp.sys.ibm.pc.hardware"
+        ],
+        "latency_ms": 4.069
+      }
+    }
+  },
+  {
+    "query_id": 1,
+    "query": "people arguing about whether God exists",
+    "methods": {
+      "cosine": {
+        "ids": [
+          760,
+          3592,
+          531,
+          4369,
+          2694
+        ],
+        "scores": [
+          0.62800175,
+          0.60333955,
+          0.57646966,
+          0.5649376,
+          0.5408898
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 4.572
+      },
+      "euclid": {
+        "ids": [
+          760,
+          531,
+          4544,
+          3592,
+          2694
+        ],
+        "scores": [
+          5.1330047,
+          5.2337527,
+          5.2375345,
+          5.335162,
+          5.3530407
+        ],
+        "categories": [
+          "alt.atheism",
+          "alt.atheism",
+          "sci.med",
+          "alt.atheism",
+          "alt.atheism"
+        ],
+        "latency_ms": 4.334
+      },
+      "dot": {
+        "ids": [
+          2418,
+          4544,
+          760,
+          4700,
+          531
+        ],
+        "scores": [
+          8.152125,
+          7.7749233,
+          7.301787,
+          7.153448,
+          6.8725376
+        ],
+        "categories": [
+          "soc.religion.christian",
+          "sci.med",
+          "alt.atheism",
+          "talk.religion.misc",
+          "alt.atheism"
+        ],
+        "latency_ms": 4.331
+      }
+    }
+  },
+  {
+    "query_id": 2,
+    "query": "advice on buying a used motorcycle",
+    "methods": {
+      "cosine": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          0.7311668,
+          0.6237538,
+          0.6237538,
+          0.5965487,
+          0.5823846
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.05
+      },
+      "euclid": {
+        "ids": [
+          1510,
+          2512,
+          348,
+          5736,
+          3576
+        ],
+        "scores": [
+          5.782199,
+          6.163366,
+          6.163366,
+          6.257443,
+          6.476092
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.647
+      },
+      "dot": {
+        "ids": [
+          1510,
+          348,
+          2512,
+          5736,
+          5513
+        ],
+        "scores": [
+          14.607395,
+          12.1571045,
+          12.1571045,
+          11.496417,
+          10.792264
+        ],
+        "categories": [
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles",
+          "rec.motorcycles"
+        ],
+        "latency_ms": 4.394
+      }
+    }
+  },
+  {
+    "query_id": 3,
+    "query": "discussion of a hockey playoff game",
+    "methods": {
+      "cosine": {
+        "ids": [
+          5395,
+          3834,
+          4421,
+          937,
+          2299
+        ],
+        "scores": [
+          0.6402604,
+          0.6311626,
+          0.58691716,
+          0.5856263,
+          0.56500894
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 4.25
+      },
+      "euclid": {
+        "ids": [
+          605,
+          2070,
+          5395,
+          4421,
+          3834
+        ],
+        "scores": [
+          6.042013,
+          6.1140175,
+          6.120051,
+          6.142171,
+          6.1659923
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 4.208
+      },
+      "dot": {
+        "ids": [
+          2070,
+          605,
+          2817,
+          5361,
+          1931
+        ],
+        "scores": [
+          11.975779,
+          11.667345,
+          10.619661,
+          10.60747,
+          10.175316
+        ],
+        "categories": [
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey",
+          "rec.sport.hockey"
+        ],
+        "latency_ms": 4.009
+      }
+    }
+  },
+  {
+    "query_id": 4,
+    "query": "government rules about encryption and gun ownership",
+    "methods": {
+      "cosine": {
+        "ids": [
+          4419,
+          3369,
+          3535,
+          2502,
+          5306
+        ],
+        "scores": [
+          0.5918391,
+          0.5882359,
+          0.57752395,
+          0.5751095,
+          0.5700288
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 4.203
+      },
+      "euclid": {
+        "ids": [
+          3369,
+          1064,
+          5310,
+          5306,
+          2502
+        ],
+        "scores": [
+          5.2776046,
+          5.4195914,
+          5.4345546,
+          5.4428263,
+          5.467544
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "talk.politics.guns"
+        ],
+        "latency_ms": 4.087
+      },
+      "dot": {
+        "ids": [
+          4026,
+          3011,
+          1064,
+          3369,
+          5795
+        ],
+        "scores": [
+          11.9585495,
+          9.728051,
+          9.301071,
+          8.438855,
+          8.117477
+        ],
+        "categories": [
+          "talk.politics.guns",
+          "talk.religion.misc",
+          "talk.politics.guns",
+          "talk.politics.guns",
+          "rec.autos"
+        ],
+        "latency_ms": 3.964
+      }
+    }
+  }
+]

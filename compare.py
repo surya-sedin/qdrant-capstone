@@ -1,0 +1,86 @@
+import json
+import statistics
+import time
+from pathlib import Path
+
+import numpy as np
+from qdrant_client import QdrantClient
+from qdrant_client.models import SearchParams
+
+URL = "http://localhost:6333"
+K = 5
+DATA_DIR = Path("data")
+RESULTS_DIR = Path("results")
+
+client = QdrantClient(url=URL)
+metadata = json.loads((DATA_DIR / "metadata.json").read_text())
+query_vecs = np.load(DATA_DIR / "query_vectors.npy")
+query_texts = json.loads((DATA_DIR / "queries.json").read_text())
+
+
+def timed(fn, repeats=20):
+    """Run fn once to warm up, then `repeats` times; return (result, median ms)."""
+    result = fn()
+    times = []
+    for _ in range(repeats):
+        t0 = time.perf_counter()
+        result = fn()
+        times.append((time.perf_counter() - t0) * 1000)
+    return result, statistics.median(times)
+
+
+def qdrant_search(collection, qvec, ef=None, exact=False):
+    """Return [(point_id, score), ...] for the top K."""
+    res = client.query_points(
+        collection_name=collection,
+        query=qvec.tolist(),
+        limit=K,
+        search_params=SearchParams(hnsw_ef=ef, exact=exact),
+        with_payload=True,
+    )
+    return [(p.id, p.score) for p in res.points]
+
+
+def run_method(search_fn, qvec):
+    """Run one method on one query and package the result."""
+    hits, ms = timed(lambda: search_fn(qvec))
+    return {
+        "ids": [int(i) for i, _ in hits],
+        "scores": [float(s) for _, s in hits],
+        "categories": [metadata[int(i)]["category"] for i, _ in hits],
+        "latency_ms": round(ms, 3),
+    }
+
+
+def run_group(methods):
+    """methods = {name: search_fn}. Run every method on every query."""
+    out = []
+    for qi, qvec in enumerate(query_vecs):
+        out.append({
+            "query_id": qi,
+            "query": query_texts[qi],
+            "methods": {name: run_method(fn, qvec) for name, fn in methods.items()},
+        })
+    return out
+
+
+def save(filename, data):
+    RESULTS_DIR.mkdir(exist_ok=True)
+    (RESULTS_DIR / filename).write_text(json.dumps(data, indent=2))
+
+
+# ---------- Part 2: distance metrics ----------
+METRIC_METHODS = {
+    "cosine": lambda q: qdrant_search("docs_cosine", q),
+    "euclid": lambda q: qdrant_search("docs_euclid", q),
+    "dot":    lambda q: qdrant_search("docs_dot", q),
+}
+
+if __name__ == "__main__":
+    metric_results = run_group(METRIC_METHODS)
+    save("distance_metrics.json", metric_results)
+
+    for r in metric_results:                      # find queries where order differs
+        orders = {name: m["ids"] for name, m in r["methods"].items()}
+        same = orders["cosine"] == orders["euclid"] == orders["dot"]
+        print(f"Query {r['query_id']} ({r['query']!r}): {'same order' if same else 'ORDER DIFFERS'}")

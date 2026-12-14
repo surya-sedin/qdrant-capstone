@@ -15,6 +15,11 @@ def get_model():
     """Load MiniLM WITHOUT its final Normalize layer (see gotcha above)."""
     full = SentenceTransformer(MODEL_NAME)
     # full[0] = Transformer, full[1] = Pooling, full[2] = Normalize
+    # Because in our Qdrant experiment, we want to compare different distance calculations (Cosine, Euclidean and Dot Product).
+
+    # Keeping the original vector magnitudes allows us to study how these metrics behave.
+
+    # If we normalize all vectors, they will all have a length of 1, which changes how Euclidean and Dot Product comparisons behave.
     return SentenceTransformer(modules=[full[0], full[1]])
 
 
